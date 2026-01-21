@@ -1,0 +1,49 @@
+{
+  "author": "Adligo Inc / Scott Morgan",
+  "bin": {
+    "fm": "./dist/fm.mjs"
+  },
+  "bugs": {
+    "url": "https://github.com/adligo/fm.ts.adligo.org/issues"
+  },
+  "description": "@see https://github.com/adligo/fm.ts.adligo.org",
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "child_process": "^1.0.2",
+    "typescript": "^5.9.3"
+  },
+  "files": [
+    "dist"
+  ],
+  "homepage": "https://github.com/adligo/fm.ts.adligo.org#readme",
+  "keywords": [
+    "symbolic",
+    "link",
+    "linking",
+    "shared",
+    "modules"
+  ],
+  "license": "Apache-2.0",
+  "name": "@ts.adligo.org/fm",
+  "main": "src/fm.mts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adligo/fm.ts.adligo.org.git"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "link-fm": "node build.cjs --install-local",
+    "test": "echo see https://github.com/adligo/fm_tests.ts.adligo.org",
+    "tsc": "tsc"
+  },
+  
+  "sharedNodeModuleProjectSLinkEnvVar": [
+    "SLINK_NODE_MODULE_SLINK"
+  ],
+  "sharedNodeModuleProjectSLinks": [
+    "slink_group_deps.ts.adligo.org"
+  ],
+  "type": "module",
+  "package.json.version": "Search for package.json.version in fm.mts and sync the version string!",
+  "version": "0.1.0"
+}
