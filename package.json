@@ -31,8 +31,8 @@
     "url": "git+https://github.com/adligo/fm.ts.adligo.org.git"
   },
   "scripts": {
-    "build": "node build.cjs",
-    "link-fm": "node build.cjs --install-local",
+    "build": "node --disable-warning=DEP0190 build.cjs",
+    "link-fm": "node --disable-warning=DEP0190 build.cjs --install-local",
     "test": "echo see https://github.com/adligo/fm_tests.ts.adligo.org",
     "tsc": "tsc"
   },
